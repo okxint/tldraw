@@ -97,6 +97,8 @@ export type TLUiTranslationKey =
 	| 'action.toggle-paste-at-cursor'
 	| 'action.toggle-wrap-mode.menu'
 	| 'action.toggle-wrap-mode'
+	| 'action.toggle-text-outline.menu'
+	| 'action.toggle-text-outline'
 	| 'action.toggle-reduce-motion.menu'
 	| 'action.toggle-reduce-motion'
 	| 'action.toggle-keyboard-shortcuts.menu'

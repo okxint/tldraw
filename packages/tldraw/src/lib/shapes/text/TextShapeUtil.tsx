@@ -20,6 +20,7 @@ import {
 	toRichText,
 	useColorMode,
 	useEditor,
+	useValue,
 } from '@tldraw/editor'
 import { useCallback } from 'react'
 import {
@@ -160,6 +161,11 @@ export class TextShapeUtil extends ShapeUtil<TLTextShape> {
 		const colorMode = useColorMode()
 		const dv = getDisplayValues(this, shape, colorMode)
 		const handleKeyDown = useTextShapeKeydownHandler(id)
+		const isTextOutlineEnabled = useValue(
+			'isTextOutlineEnabled',
+			() => this.editor.user.getIsTextOutlineEnabled(),
+			[this.editor]
+		)
 
 		return (
 			<RichTextLabel
@@ -176,7 +182,7 @@ export class TextShapeUtil extends ShapeUtil<TLTextShape> {
 				isSelected={isSelected}
 				textWidth={width}
 				textHeight={height}
-				showTextOutline={this.options.showTextOutline}
+				showTextOutline={this.options.showTextOutline && isTextOutlineEnabled}
 				style={{
 					transform: `scale(${scale})`,
 					transformOrigin: 'top left',
@@ -214,7 +220,7 @@ export class TextShapeUtil extends ShapeUtil<TLTextShape> {
 				labelColor={dv.color}
 				bounds={exportBounds}
 				padding={0}
-				showTextOutline={this.options.showTextOutline}
+				showTextOutline={this.options.showTextOutline && this.editor.user.getIsTextOutlineEnabled()}
 			/>
 		)
 	}
