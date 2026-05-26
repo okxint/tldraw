@@ -24,6 +24,7 @@ import {
 	ToggleLockMenuItem,
 	TogglePasteAtCursorItem,
 	ToggleSnapModeItem,
+	ToggleTextOutlineItem,
 	ToggleToolLockItem,
 	ToggleTransparentBgMenuItem,
 	ToggleWrapModeItem,
@@ -159,6 +160,7 @@ export function PreferencesGroup() {
 					<ToggleToolLockItem />
 					<ToggleGridItem />
 					<ToggleWrapModeItem />
+					<ToggleTextOutlineItem />
 					<ToggleFocusModeItem />
 					<ToggleEdgeScrollingItem />
 					<ToggleDynamicSizeModeItem />

@@ -577,6 +577,20 @@ export function ToggleWrapModeItem() {
 }
 
 /** @public @react */
+export function ToggleTextOutlineItem() {
+	const editor = useEditor()
+	const isTextOutlineEnabled = useValue(
+		'isTextOutlineEnabled',
+		() => editor.user.getIsTextOutlineEnabled(),
+		[editor]
+	)
+
+	return (
+		<TldrawUiMenuActionCheckboxItem actionId="toggle-text-outline" checked={isTextOutlineEnabled} />
+	)
+}
+
+/** @public @react */
 export function ToggleDarkModeItem() {
 	const editor = useEditor()
 	const isDarkMode = useValue('isDarkMode', () => editor.user.getIsDarkMode(), [editor])

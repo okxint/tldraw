@@ -98,6 +98,8 @@ export const DEFAULT_TRANSLATION = {
 	'action.toggle-paste-at-cursor': 'Toggle paste at cursor',
 	'action.toggle-wrap-mode.menu': 'Select on wrap',
 	'action.toggle-wrap-mode': 'Toggle select on wrap',
+	'action.toggle-text-outline.menu': 'Text outline',
+	'action.toggle-text-outline': 'Toggle text outline',
 	'action.toggle-reduce-motion.menu': 'Reduce motion',
 	'action.toggle-reduce-motion': 'Toggle reduce motion',
 	'action.toggle-keyboard-shortcuts.menu': 'Enable keyboard shortcuts',

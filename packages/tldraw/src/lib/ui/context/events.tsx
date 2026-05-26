@@ -101,6 +101,7 @@ export interface TLUiEventMap {
 	'toggle-tool-lock': null
 	'toggle-grid-mode': null
 	'toggle-wrap-mode': null
+	'toggle-text-outline': null
 	'toggle-focus-mode': null
 	'input-mode': { value: string }
 	'toggle-invert-zoom': null
