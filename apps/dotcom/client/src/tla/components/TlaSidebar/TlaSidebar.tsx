@@ -10,7 +10,6 @@ import {
 } from '../../utils/local-session-state'
 import { TlaSidebarCreateFileButton } from './components/TlaSidebarCreateFileButton'
 import { TlaSidebarDotDevLink } from './components/TlaSidebarDotDevLink'
-import { TlaSidebarHelpMenu } from './components/TlaSidebarHelpMenu'
 import { TlaSidebarRecentFiles } from './components/TlaSidebarRecentFiles'
 import { TlaSidebarRecentFilesNew } from './components/TlaSidebarRecentFilesNew'
 import { TlaUserSettingsMenu } from './components/TlaSidebarUserSettingsMenu'
@@ -108,7 +107,6 @@ export const TlaSidebar = memo(function TlaSidebar() {
 					<TlaSidebarDotDevLink />
 					<div className={styles.sidebarBottomRow}>
 						<TlaUserSettingsMenu />
-						<TlaSidebarHelpMenu />
 					</div>
 				</div>
 			</div>
